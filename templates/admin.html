@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Feedback</title>
+</head>
+<body>
+
+<h2>User Feedback</h2>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Message</th>
+    <th>Date</th>
+</tr>
+
+{% for f in feedbacks %}
+<tr>
+    <td>{{ f.user_name }}</td>
+    <td>{{ f.message }}</td>
+    <td>{{ f.created_at }}</td>
+</tr>
+{% endfor %}
+
+</table>
+</body>
+</html>

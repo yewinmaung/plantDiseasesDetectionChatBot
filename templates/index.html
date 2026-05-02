@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Strawberry Plant Disease Detection</title>
+    
+    <link rel="stylesheet" href="/static/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="shortcut icon" href="/static/logo/69674ebc9806edownload-removebg-preview.png" type="image/x-icon">
+    <link rel="stylesheet" href="/static/fontawsome/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+   
+<div class="row m-5">
+     <h2 class="d-flex justify-content-center">
+        <img src="/static/logo/69674ebc9806edownload-removebg-preview.png" alt="" class="">
+    </h2>
+    <h1>Strawberry Plant Disease Prediction</h1>
+    <div class="col-12">
+        <div class="row w-100">
+    <div class="col-12 col-md-12">
+         <div class="card">
+        <div id="alert-container1"></div>
+        
+
+        <div class="d-flex "><div style="width: 100px;color: blue;" class="text-primary"><i class="fa-solid fa-upload"></i></div>
+            <div class="pt-5 px-2"><h2 class="">Upload Photo for Check</h2></div>
+        </div>
+        <input type="file" id="img" accept="image/*">
+       <div class="w-100">
+         <button onclick="detect()">Check</button>
+       </div>
+
+        <div id="result" class="result"></div>
+    </div>
+    </div>
+     <div class="col-12 col-md-12">
+     <div class="card">
+        <div id="alert-container"></div>
+
+         <div class="d-flex ">
+            <div style="width: 100px;color: blue;" class="text-primary">
+                <i class="fa-regular fa-comment"></i>
+            </div>
+            <div class="pt-5 px-2"><h2 class="">Send Feedback</h2></div>
+        </div>
+       <div class="input-group">
+  <input type="text" placeholder="Your Name" required aria-label="First name" id="name" class="form-control">
+  
+</div>
+
+<textarea id="msg" placeholder="Your feedback" class="form form-control"></textarea>
+<span>Upload Photo</span>
+<input type="file" id="feedback_image" accept="image/*">
+<div class="w-100">
+    <button onclick="sendFeedback()">Send Feedback</button>
+</div>
+
+    </div>
+   </div>
+ 
+</div>
+   </div>
+    </div>
+</div>
+  
+</div>
+
+<script src="/static/js/app.js"></script>
+<script src="/static/jquery/dist/jquery.min.js"></script>
+<script src="/static/bootstrap/dist/js/bootstrap.min.js"></script>
+<script src="/static/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/static/fontawsome/js/all.min.js"></script>
+
+</body>
+
+</html>
